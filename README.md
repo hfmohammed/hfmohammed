@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Hassan%20Mohammed&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=CMPUT%20455%20Teaching%20Assistant%20%40%20University%20of%20Alberta%20%7C%20prev%20CGI%2C%20Scale%20AI&descAlignY=58&descSize=18&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Hassan%20Mohammed&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Winter%202027%3A%20Incoming%20%40%20AHS%20%2B%20CMPUT%20393%20TA%20%7C%20CMPUT%20455%20TA%20%7C%20prev%20CGI%2C%20Scale%20AI&descAlignY=58&descSize=18&animation=fadeIn" />
 
 </div>
 
@@ -20,7 +20,10 @@
 I'm a fourth-year **Computing Science Honours** student at the **University of Alberta** who loves building software. I care about code that actually ships and holds up in the real world.
 
 
-- 🧑‍🏫 **Teaching Assistant** @ **University of Alberta** _(Sep 2026 – Present)_: support **CMPUT 455: Search, Knowledge, and Simulation**, help students with search algorithms, game-playing AI, and Monte Carlo methods, and grade assignments
+- 🏥 **Incoming Software Intern** @ **Alberta Health Services (AHS)** _(Jan 2027)_
+- 🧑‍🏫 **Teaching Assistant** @ **University of Alberta**.
+   - **Fall 2026 - CMPUT 455:** Search, Knowledge, and Simulation _(Sep 2026 – Dec 2026)_. I help students with search algorithms, game-playing AI, and Monte Carlo methods, and grade assignments.
+   - **Winter 2027 - CMPUT 393:** Scalable Data-Intensive Analytics _(Jan 2027)_.
 - 🏢 **Full Stack Developer Intern** @ **CGI Inc.** _(May 2026 – Aug 2026)_: cut regression testing time **80%** at **~90%** coverage on a government platform serving **2M+ workers** with a **150+ test** Playwright/NUnit suite across **21 user roles** in Azure DevOps CI/CD; resolved **20+ production-blocking bugs** and redesigned **10+ REST** endpoints
 - 🔬 **Undergraduate Research Assistant** @ UAlberta _(May 2025 – Aug 2025)_: automated **90%+** of pose-estimation evaluation for a **6-model** benchmarking study and built the 3D mesh/joint visualization tool the team used to validate markerless tracking
 - 🧪 **Software Engineer Intern** @ **Outlier AI (Scale AI)** _(Jan 2025 – Apr 2025)_: analyzed **300+** pull requests and redesigned **500+** task specs & validation suites, lifting AI agent task-completion **~30%**
